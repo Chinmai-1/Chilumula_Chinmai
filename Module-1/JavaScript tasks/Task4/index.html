@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Event Portal - Task 4</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h1>Community Event Portal</h1>
+    <p>Task 4 - Functions, Closures & Higher-Order Functions</p>
+</header>
+
+<section>
+
+    <h2>Community Events</h2>
+
+    <div class="controls">
+
+        <button onclick="showAllEvents()">
+            Show All Events
+        </button>
+
+        <button onclick="filterEventsByCategory('Music')">
+            Music Events
+        </button>
+
+        <button onclick="filterEventsByCategory('Sports')">
+            Sports Events
+        </button>
+
+    </div>
+
+    <div id="eventContainer"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 Community Event Portal</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Community Event Portal</title>
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+rel="stylesheet">
+        <style>
+
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+</style>
+
+        <style>
+            #welcomeBanner{
+                background-color:cornflowerblue;
+                padding: 50px;
+                text-align: center;
+            }
+            .highlight {
+                background-color: rgb(237, 201, 123);
+                font-weight: bold;
+            }
+            .eventImage {
+            border: 3px solid black;
+            width: 200px;
+            height: 150px;
+            }
+        </style>
+    </head>
+    <body>
+        <!--Navigation-->
+        <!--Main-->
+        <!--Footer-->
+        
+        <h1 id="mainHeader">
+    Welcome to Community Portal
+</h1>
+
+        <nav>
+    <a href="#home">Home</a> |
+    <a href="#events">Events</a> |
+    <a href="#contact">Contact</a> |
+    <a href="help.html" target="_blank">Help</a>
+
+    </nav>
+    
+<hr>
+        
+        <div id="welcomeBanner">
+        <h1>Welcome User</h1>
+
+        <p class="highlight">
+            Registration is now open.
+        </p>
+
+        <p>
+            Special Offer:
+            <span style="color:red; 
+            font-weight:bold;">
+                Free entry for first 50 users!!
+            </span>
+        </p>
+        </div>
+        <section id="home">
+    <h2>Home</h2>
+    <p>Welcome to our community event portal.</p>
+</section>
+
+<section id="events">
+    <h2>Events</h2>
+    <p>Community events.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Ph.no:+91 XXXXXXXXXX</p>
+</section>
+        
+
+        <h2>Events Gallery</h2>
+        <table border="1">
+            <tr>
+                <td>
+                    <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg"
+                    alt="Music Event"
+                    title="Music Event"
+                    class="eventImage">
+                    <p>Music Event</p>
+                </td>
+                <td>
+                    <img src="https://img.etimg.com/thumb/width-1200,height-1200,imgsize-60751,resizemode-75,msid-50058151/industry/cons-products/food/food-festivals-are-hot-new-trend-in-the-metros-but-how-viable-is-the-business.jpg"
+                    alt="Food Festival"
+                    title="Food Festival"
+                    class="eventImage">
+                    <p>Food Festival</p>
+                </td>
+                <td>
+                    <img src="https://pec.ac.in/sites/default/files/styles/event/public/headline/images/71-annual_athletic_meet_pec%2520%25285%2529.JPG?itok=pM7ByuHA"
+                    alt="Sports Event"
+                    title="Sports Event"
+                    class="eventImage">
+                    <p>Sports Event</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="https://www.eventbrite.com.au/blog/wp-content/uploads/2022/09/People-Line-Dancing-768x348.jpg"
+                    alt="Dance Event"
+                    title="Dance Event"
+                    class="eventImage">
+                    <p>Dance Event</p>
+                </td>
+                <td>
+                    <img src="https://images.stockcake.com/public/f/2/0/f204c4b9-97f6-4d56-a091-67e59fa969c6_large/outdoor-art-exhibition-stockcake.jpg"
+                    alt="Art Event"
+                    title="Art Event"
+                    class="eventImage">
+                    <p>Art Event</p>
+                </td>
+                <td>
+                    <img src="https://www.carnivalworld.sg/wp-content/uploads/2023/07/Table-box-games.jpg"
+                    alt="Games Event"
+                    title="Games Event"
+                    class="eventImage">
+                    <p>Games Event</p>
+                </td>
+            </tr>
+        </table>
+        
+        <h2>Event Registration Form</h2>
+
+<form onsubmit="showMessage()">
+    Name: <input type="text"
+           placeholder="Enter Name"
+           required
+           autofocus>
+
+    <br><br>
+
+    Email: <input type="email"
+           placeholder="Enter Email"
+           required>
+
+    <br><br>
+
+    Date: <input type="date" required>
+
+    <br><br>
+
+    Event: <select required>
+        <option value="">Select Event</option>
+        <option>Music</option>
+        <option>Food</option>
+        <option>Sports</option>
+        <option>Dance</option>
+        <option>Art</option>
+        <option>Games</option>
+    </select>
+
+    <br><br>
+
+    <textarea placeholder="Enter Message"></textarea>
+
+    <br><br>
+
+    <button type="submit">Register</button>
+
+    <br><br>
+
+    <output id="result"></output>
+
+</form>
+
+    <script>
+
+function showMessage() {
+    event.preventDefault();
+
+    document.getElementById("result").innerHTML = "<span style='color:green;'>Registration Successful</span>";
+    }
+    </script>
+
+    <h3>Phone Validation</h3>
+
+<input type="text"
+       id="phone"
+       onblur="validatePhone()"
+       placeholder="Enter Phone Number">
+
+<p id="phoneMsg"></p>
+<script>
+
+function validatePhone() {
+
+    let phone =
+        document.getElementById("phone").value;
+
+    if(phone.length != 10) {
+
+        document.getElementById("phoneMsg").innerHTML =
+            "Phone number must contain 10 digits";
+    }
+    else {
+
+        document.getElementById("phoneMsg").innerHTML =
+            "Valid Phone Number";
+    }
+}
+
+</script>
+
+<h3>Select Event</h3>
+
+<select onchange="showFee(this.value)">
+    <option value="">Choose</option>
+    <option value="200">Music</option>
+    <option value="250">Food</option>
+    <option value="100">Sports</option>
+    <option value="150">Dance</option>
+    <option value="100">Art</option>
+    <option value="100">Games</option>
+</select>
+
+<p id="fee"></p>
+<script>
+
+function showFee(amount) {
+
+    document.getElementById("fee").innerHTML =
+        "Event Fee: ₹" + amount;
+}
+
+</script>
+
+<textarea onkeyup="countCharacters(this)">
+</textarea>
+
+<p id="count">Characters: 0</p>
+<script>
+
+function countCharacters(element) {
+
+    let total = element.value.length;
+
+    document.getElementById("count").innerHTML =
+        "Characters: " + total;
+}
+
+</script>
+
+<h2>Event Promo Video</h2>
+
+<video width="400"
+       controls
+       oncanplay="videoReady()">
+
+    <source src="sample.mp4" type="video/mp4">
+
+</video>
+
+<p id="videoMsg"></p>
+<script>
+
+function videoReady() {
+
+    document.getElementById("videoMsg").innerHTML =
+        "Video ready to play";
+}
+
+</script>
+
+
+<script>
+
+window.onbeforeunload = function() {
+
+    return "Are you sure you want to leave?";
+}
+
+</script>
+
+<select id="savedEvent">
+
+    <option>Events</option>
+    <option>Music</option>
+    <option>Food</option>
+    <option>Sports</option>
+    <option>Dance</option>
+    <option>Art</option>
+    <option>Games</option>
+
+</select>
+
+<button onclick="savePreference()">
+    Save Preference
+</button>
+
+<button onclick="clearPreference()">
+    Clear Preference
+</button>
+<script>
+
+function savePreference() {
+
+    let eventName =
+        document.getElementById("savedEvent").value;
+
+    localStorage.setItem("event", eventName);
+
+    alert("Preferences Saved");
+}
+
+window.onload = function() {
+
+    let saved =
+        localStorage.getItem("event");
+
+    if(saved) {
+
+        document.getElementById("savedEvent").value =
+            saved;
+    }
+}
+
+function clearPreference() {
+
+    localStorage.clear();
+    sessionStorage.clear();
+
+    alert("Storage Cleared");
+}
+
+</script>
+
+<button onclick="findLocation()">
+    Find Nearby Events
+</button>
+
+<p id="location"></p>
+<script>
+
+function findLocation() {
+
+    navigator.geolocation.getCurrentPosition(
+        success,
+        error,
+        {
+            enableHighAccuracy: true,
+            timeout: 5000
+        }
+    );
+}
+
+function success(position) {
+
+    document.getElementById("location").innerHTML =
+
+        "Latitude: " +
+        position.coords.latitude +
+
+        "<br>Longitude: " +
+        position.coords.longitude;
+}
+
+function error() {
+
+    alert("Location access denied or timeout");
+}
+
+</script>
+
+    </body>
+</html>

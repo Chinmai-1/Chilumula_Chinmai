@@ -1,0 +1,71 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header p{
+    color:#d1d5db;
+}
+
+section{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#1f2937;
+}
+
+.event-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.event-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.event-card p{
+    margin:8px 0;
+}
+
+.object-data{
+    margin-top:15px;
+    padding-top:15px;
+    border-top:1px solid #e5e7eb;
+}
+
+.object-data li{
+    margin:5px 0;
+}
+
+footer{
+    margin-top:auto;
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

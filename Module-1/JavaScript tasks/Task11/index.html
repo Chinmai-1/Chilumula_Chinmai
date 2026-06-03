@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Community Event Portal - Task 11</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h1>Community Event Portal</h1>
+    <p>Task 11 - Working with Forms</p>
+</header>
+
+<section class="form-container">
+
+    <h2>Event Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <div class="form-group">
+
+            <label>Name</label>
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter your name">
+
+            <small id="nameError"></small>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Email</label>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter your email">
+
+            <small id="emailError"></small>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Select Event</label>
+
+            <select name="event">
+
+                <option value="">
+                    Choose Event
+                </option>
+
+                <option>
+                    Music Festival
+                </option>
+
+                <option>
+                    Food Carnival
+                </option>
+
+                <option>
+                    Football Tournament
+                </option>
+
+            </select>
+
+            <small id="eventError"></small>
+
+        </div>
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <p id="successMessage"></p>
+
+</section>
+
+<footer>
+    <p>© 2026 Community Event Portal</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>

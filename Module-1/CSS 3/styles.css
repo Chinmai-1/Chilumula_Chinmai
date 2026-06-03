@@ -1,0 +1,200 @@
+/* Header styles */
+
+h2{
+    color: darkblue;
+}
+
+/* Main heading styles */
+
+h1{
+    color: darkred;
+    text-align: center;
+}
+
+/* Button styles */
+
+.cta-button{
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+}
+
+/* Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Element Selector */
+h2{
+    color: rgb(0, 0, 0);
+}
+/* ID Selector */
+#mainHeader{
+    background-color: lightblue;
+    padding: 20px;
+}
+/* Class Selector */
+.eventCard{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+/* Grouping Selector */
+h3, p{
+    color: brown;
+}
+/* Hex color*/
+h2{
+    color: #ff0000;
+}
+/* RGBA color */
+body{
+    background-color: rgba(0, 0, 255, 0.2);
+}
+/* Background image */
+body{
+
+    background-image: url("https://via.placeholder.com/1200");
+
+    background-color: lightgray;
+}
+/*Gradient*/
+section h2{
+
+    background: linear-gradient(to right,
+    blue,
+    lightblue);
+
+    color: white;
+
+    padding: 10px;
+}
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+}
+.description{
+
+    font-size: 18px;
+
+    font-style: italic;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    line-height: 30px;
+}
+/* Remove bullets */
+
+ul{
+    list-style-type: none;
+}
+
+
+/* List spacing */
+
+li{
+    margin: 10px;
+    padding: 5px;
+}
+
+
+/* Link styles */
+
+a:link{
+    color: blue;
+}
+
+a:hover{
+    color: red;
+}
+
+a:active{
+    color: green;
+}
+
+a:visited{
+    color: purple;
+}
+table{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    text-align: center;
+}
+
+th, td{
+
+    border: 1px solid black;
+
+    padding: 10px;
+}
+
+tr:nth-child(even){
+
+    background-color: lightgray;
+}
+.eventCard{
+
+    border: 3px solid black;
+
+    padding: 20px;
+
+    margin: 20px;
+}
+.hiddenBox{
+    visibility: hidden;
+}
+
+.noneBox{
+    display: none;
+}
+.news{
+
+    column-count: 2;
+
+    column-gap: 30px;
+
+    column-rule: 1px solid gray;
+}
+@media screen and (max-width: 768px){
+
+    nav a{
+
+        display: block;
+
+        margin: 10px 0;
+    }
+
+    img{
+
+        width: 100%;
+    }
+
+    body{
+
+        font-size: 14px;
+    }
+}
+.container{
+
+    width: 80%;
+
+    height: 50vh;
+}
+.cards{
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}

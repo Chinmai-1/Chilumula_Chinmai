@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Community Event Portal - Task 12</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h1>Community Event Portal</h1>
+    <p>Task 12 - AJAX & Fetch API</p>
+</header>
+
+<section class="form-container">
+
+    <h2>Event Registration</h2>
+
+    <form id="registrationForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Email"
+            required>
+
+        <select id="eventName" required>
+
+            <option value="">
+                Select Event
+            </option>
+
+            <option>
+                Music Festival
+            </option>
+
+            <option>
+                Food Carnival
+            </option>
+
+            <option>
+                Football Tournament
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <div id="loader">
+        Sending Registration...
+    </div>
+
+    <p id="message"></p>
+
+</section>
+
+<footer>
+    <p>© 2026 Community Event Portal</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>

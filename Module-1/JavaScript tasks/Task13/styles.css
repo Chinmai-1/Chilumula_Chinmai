@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header p{
+    color:#d1d5db;
+}
+
+.storage-container{
+    width:90%;
+    max-width:600px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.storage-container h2{
+    margin-bottom:15px;
+    color:#1f2937;
+}
+
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:6px;
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+}
+
+button{
+    flex:1;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+#message{
+    margin-top:20px;
+    font-weight:bold;
+    text-align:center;
+    color:green;
+}
+
+hr{
+    margin:30px 0;
+}
+
+#visitCount{
+    font-size:18px;
+    font-weight:500;
+    color:#2563eb;
+}
+
+footer{
+    margin-top:auto;
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

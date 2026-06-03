@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Community Event Portal - Task 13</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h1>Community Event Portal</h1>
+    <p>Task 13 - Local Storage & Session Storage</p>
+</header>
+
+<section class="storage-container">
+
+    <h2>Save Event Preference</h2>
+
+    <select id="eventPreference">
+
+        <option value="">
+            Select Event
+        </option>
+
+        <option>
+            Music Festival
+        </option>
+
+        <option>
+            Food Carnival
+        </option>
+
+        <option>
+            Football Tournament
+        </option>
+
+        <option>
+            Art Exhibition
+        </option>
+
+    </select>
+
+    <div class="buttons">
+
+        <button onclick="savePreference()">
+            Save Preference
+        </button>
+
+        <button onclick="clearPreference()">
+            Clear Preference
+        </button>
+
+    </div>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h2>Session Visit Counter</h2>
+
+    <p id="visitCount"></p>
+
+</section>
+
+<footer>
+    <p>© 2026 Community Event Portal</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
